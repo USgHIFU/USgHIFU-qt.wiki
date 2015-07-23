@@ -1,0 +1,16 @@
+When an error of the devices (i.e., the controller of power amplifiers, the controller of the degassed water system) occurs, the type of the error should be sent to the console for the management of occurred errors. Therefore, the error codes of devices are defined by using the data structure of enum.
+
+In the declaration of the class of the controller of power amplifiers, the data type of 'errorCode' is defined and the function of 'error' is declarated as below. This is only an example, not the needed definition.
+
+class controllerPowerAmplifiers
+{
+private:
+  enum errorCode{
+    NoError,
+    ErrorA,
+    ErrorB,
+    ErrorC};
+  errorCode error();
+}
+
+In the function of 'error', the variable with the type of 'errorCode' is returned, and the console could handle the error according to the value of 'errorCode'.
